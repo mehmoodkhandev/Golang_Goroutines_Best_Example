@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Email</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .header {
+      background: #4b6cb7; /* blue-purple theme */
+      background: linear-gradient(135deg, #4b6cb7 0%, #182848 100%);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .body {
+      padding: 30px 20px;
+      text-align: center;
+      color: #333;
+    }
+    .body h2 {
+      color: #4b6cb7;
+      margin-bottom: 20px;
+    }
+    .body p {
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 10px 0;
+    }
+    .footer {
+      background: #f4f4f4;
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: #777;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background-color: #4b6cb7;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background-color: #182848;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Welcome to Our {{.SiteName}} 🎉</h1>
+    </div>
+    <div class="body">
+      <h2>Thank You for Registering!</h2>
+      <p>We’re excited to have you on board. You now have full access to explore our platform and enjoy all the features.</p>
+      <p>If you ever need assistance, our support team is always here to help.</p>
+      <a href="https://yourwebsite.com" class="btn">Visit Our Website</a>
+    </div>
+    <div class="footer">
+      &copy; 2025 Your Website. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
